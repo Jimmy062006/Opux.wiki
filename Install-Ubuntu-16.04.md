@@ -11,6 +11,7 @@ Head over to https://www.microsoft.com/net/core#linuxubuntu to ensure the code b
 Now that we've added the repository we can now install.
 
 > sudo apt-get install dotnet-dev-1.0.4
+This will take some time.  Go grab a beer.
 
 # Step 2
 
