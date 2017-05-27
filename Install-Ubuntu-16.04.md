@@ -50,4 +50,4 @@ You need to replace "yourpasswordhere" with your own. Successfully running this 
 
 >Query OK, 0 rows affected (0.00 sec)
 
-**REMEMBER** the password for the seat database user as we will need it later to configure Opux.
+**REMEMBER** the password for the discord database user as we will need it later to configure Opux.
