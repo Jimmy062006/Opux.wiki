@@ -1,0 +1,22 @@
+# Step 1
+
+Head over to https://www.microsoft.com/net/core#linuxubuntu to ensure the code below is correct.  It is probably best to use their code.
+
+> sudo sh -c 'echo "deb [arch=amd64] https://apt-mo.trafficmanager.net/repos/dotnet-release/ xenial main" > /etc/apt/sources.list.d/dotnetdev.list'
+> sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 417A0893> 
+> sudo apt-get update
+
+Now that we've added the repository we can now install.
+
+> sudo apt-get install dotnet-dev-1.0.4
+
+# Step 2
+
+We will be installing the bot via Git.  If you don't have it installed install by:
+>sudo apt-get install git -y
+
+Now time to clone the bot
+>git clone https://github.com/Jimmy062006/Opux.git
+
+~~will update more, ran out of time.
+
