@@ -40,6 +40,7 @@ Lets run the command to create the discord database:
 
 The output should be similar to the below:
 >mysql> create database discord;
+
 >Query OK, 1 row affected (0.00 sec)
 
 
