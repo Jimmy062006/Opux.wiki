@@ -43,4 +43,11 @@ The output should be similar to the below:
 
 >Query OK, 1 row affected (0.00 sec)
 
+Next, we create the user that Opux itself will use to connect and use the discord database:
+>GRANT ALL ON discord.* to discord@localhost IDENTIFIED BY 'yourpasswordhere';
 
+You need to replace "yourpasswordhere" with your own. Successfully running this should present you with output similar to the below:
+
+>Query OK, 0 rows affected (0.00 sec)
+
+**REMEMBER** the password for the seat database user as we will need it later to configure Opux.
