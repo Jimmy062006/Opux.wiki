@@ -1,6 +1,6 @@
 # Step 1
 
-Head over to https://www.microsoft.com/net/core#linuxubuntu to ensure the code below is correct.  It is probably best to use their code.
+Head over to https://www.microsoft.com/net/core#linuxubuntu to ensure the code below is correct.  **It is probably best to use their code.**
 
 > sudo sh -c 'echo "deb [arch=amd64] https://apt-mo.trafficmanager.net/repos/dotnet-release/ xenial main" > /etc/apt/sources.list.d/dotnetdev.list'
 
