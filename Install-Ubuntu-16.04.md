@@ -23,4 +23,23 @@ Now time to clone the bot
 >git clone https://github.com/Jimmy062006/Opux.git
 
 ~~will update more, ran out of time.
+#Step 3
+
+Install MySql
+>apt-get install mysql-server expect -y
+
+Fire up MySql
+>mysql -uroot -p
+
+This will prompt you for a password. Use the password you configured.  You should get something like below.
+>[...]
+mysql>
+
+Lets run the command to create the discord database:
+>create database discord;
+
+The output should be similar to the below:
+mysql> create database discord;
+Query OK, 1 row affected (0.00 sec)
+
 
