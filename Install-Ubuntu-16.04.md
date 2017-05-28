@@ -123,14 +123,17 @@ connstring (this is your mysql info)
 If you decide to use the fleetup.  The UserId and APICode there is not EVE, it is from the Fleetup website.
 
 Now lets get this party started!  While we are still in the Opux directory lets run:
-```dotnet build```
+```
+dotnet build
+```
 
 Rename your settings.new.json to settings.json and copy it to:
 ```Opux/src/Opux/bin/Debug/netcoreapp1.1/```
 
 It's time to really make the magic come and bring your bot alive!
-
-```dotnet run```
+```
+dotnet run
+```
 
 There you have it, you should now have a fully functional bot on your discord.
 
