@@ -12,9 +12,9 @@ sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 417A0893>
 sudo apt-get update
 ```
 Now that we've added the repository we can now install.
-
-> sudo apt-get install dotnet-dev-1.0.4
-
+```
+sudo apt-get install dotnet-dev-1.0.4
+```
 This will take some time.  Go grab a beer.
 
 # Step 2 
@@ -28,42 +28,52 @@ Now that the bot is running you need to invite it to your server. Go back to you
 # Step 3
 
 We will be installing the bot via Git.  If you don't have it installed install by:
->sudo apt-get install git -y
-
+```
+sudo apt-get install git -y
+```
 Now time to clone the bot
->git clone https://github.com/Jimmy062006/Opux.git
-
+```
+git clone https://github.com/Jimmy062006/Opux.git
+```
 ~~will update more, ran out of time.
 # Step 4
 
 Install MySql
->apt-get install mysql-server expect -y
-
+```
+apt-get install mysql-server expect -y
+```
 Fire up MySql
->mysql -uroot -p
-
+```
+mysql -uroot -p
+```
 This will prompt you for a password. Use the password you configured.  You should get something like below.
->[...]
+```
+[...]
 mysql>
-
+```
 Lets run the command to create the discord database:
->create database discord;
-
+```
+create database discord;
+```
 The output should be similar to the below:
->mysql> create database discord;
-
->Query OK, 1 row affected (0.00 sec)
-
+```
+mysql> create database discord;
+```
+```
+Query OK, 1 row affected (0.00 sec)
+```
 Next, we create the user that Opux itself will use to connect and use the discord database:
->GRANT ALL ON discord.* to discord@localhost IDENTIFIED BY 'yourpasswordhere';
-
+```
+GRANT ALL ON discord.* to discord@localhost IDENTIFIED BY 'yourpasswordhere';
+```
 You need to replace "yourpasswordhere" with your own. Successfully running this should present you with output similar to the below:
-
->Query OK, 0 rows affected (0.00 sec)
-
+```
+Query OK, 0 rows affected (0.00 sec)
+```
 Now it is time to build some of the database.  I personally used phpmyadmin.  If you don't already have that.  Here is a great guide.  https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-16-04
 
->CREATE TABLE `authUsers` (
+```
+CREATE TABLE `authUsers` (
   `id` int(15) NOT NULL,
   `eveName` varchar(365) COLLATE utf8_unicode_ci NOT NULL,
   `characterID` varchar(64) COLLATE utf8_unicode_ci NOT NULL,
@@ -72,7 +82,8 @@ Now it is time to build some of the database.  I personally used phpmyadmin.  If
   `active` varchar(10) COLLATE utf8_unicode_ci NOT NULL DEFAULT 'yes',
   `addedOn` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
-
+```
+```
 >CREATE TABLE `pendingUsers` (
   `id` int(56) NOT NULL,
   `characterID` varchar(128) NOT NULL,
@@ -83,23 +94,27 @@ Now it is time to build some of the database.  I personally used phpmyadmin.  If
   `active` varchar(128) NOT NULL,
   `dateCreated` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+```
 
 **REMEMBER** the password for the discord database user as we will need it later to configure Opux.
 
 # STEP 5
 
 Time to get into the settings.json to set it up
->cd Opux/src/Opux
-
+```
+cd Opux/src/Opux
+```
 Once in the folder run:
->dotnet restore
-
+```
+dotnet restore
+```
 This will build everything for us to edit.
->nano settings.new.json
-
+```
+nano settings.new.json
+```
 Key things in the settings.new.json.
->token (this is the token of your bot from the discord webpage
-
->Guildid (this is your discord server)
-
->connstring (this is your mysql info)
+```
+token (this is the token of your bot from the discord webpage
+Guildid (this is your discord server)
+connstring (this is your mysql info)
+```
