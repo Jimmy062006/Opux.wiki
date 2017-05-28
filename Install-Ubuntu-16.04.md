@@ -21,11 +21,13 @@ This will take some time.  Go grab a beer.
 
 It's time to register your bot.  You can do this via https://discordapp.com/developers/applications/me
 
-Name it whatever you want the bot to be named. One the app is created click the Create Bot User button. This will give you the token for the config file. Step 5 - Invite your bot
+Name it whatever you want the bot to be named. Once the app is created click the Create Bot User button. This will give you the token for the config file.
+
+# Step 3 
 
 Now that the bot is running you need to invite it to your server. Go back to your discord application page and look for the client/app id. Next head too https://discordapp.com/oauth2/authorize?&client_id=**INSERT_ID_HERE**&scope=bot and authorize it for your desired server.  **Keep the token key available from the bot page, we will need this later.**
 
-# Step 3
+# Step 4
 
 We will be installing the bot via Git.  If you don't have it installed install by:
 ```
@@ -36,7 +38,7 @@ Now time to clone the bot
 git clone https://github.com/Jimmy062006/Opux.git
 ```
 ~~will update more, ran out of time.
-# Step 4
+# Step 5
 
 Install MySql
 ```
@@ -98,7 +100,7 @@ CREATE TABLE `pendingUsers` (
 
 **REMEMBER** the password for the discord database user as we will need it later to configure Opux.
 
-# STEP 5
+# STEP 6
 
 Time to get into the settings.json to set it up
 ```
