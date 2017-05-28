@@ -84,7 +84,7 @@ CREATE TABLE `authUsers` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
 ```
 ```
->CREATE TABLE `pendingUsers` (
+CREATE TABLE `pendingUsers` (
   `id` int(56) NOT NULL,
   `characterID` varchar(128) NOT NULL,
   `corporationID` varchar(128) NOT NULL,
@@ -118,3 +118,19 @@ token (this is the token of your bot from the discord webpage
 Guildid (this is your discord server)
 connstring (this is your mysql info)
 ```
+If you decide to use the fleetup.  The UserId and APICode there is not EVE, it is from the Fleetup website.
+
+Now lets get this party started!  While we are still in the Opux directory lets run:
+```dotnet build```
+
+Rename your settings.new.json to settings.json and copy it to:
+```Opux/src/Opux/bin/Debug/netcoreapp1.1/```
+
+It's time to really make the magic come and bring your bot alive!
+
+```dotnet run```
+
+There you have it, you should now have a fully functional bot on your discord.
+
+# NOTES
+>To bring up your bot run screen and navigate to Opux/src/Opux and start it with dotnet run. Now detach the screen (Ctrl + A , D) and see your bot coming alive.
