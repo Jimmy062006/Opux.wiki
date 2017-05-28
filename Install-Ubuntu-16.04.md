@@ -72,7 +72,7 @@ You need to replace "yourpasswordhere" with your own. Successfully running this 
 ```
 Query OK, 0 rows affected (0.00 sec)
 ```
-Now it is time to build some of the database.  I personally used phpmyadmin.  If you don't already have that.  Here is a great guide.  https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-16-04
+Now it is time to build some of the database.  I personally used phpmyadmin.  If you don't already have that.  Here is a great guide.  https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-16-04  You will kiss me later.
 
 ```
 CREATE TABLE `authUsers` (
