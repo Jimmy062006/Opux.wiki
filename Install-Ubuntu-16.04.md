@@ -14,7 +14,15 @@ Now that we've added the repository we can now install.
 
 This will take some time.  Go grab a beer.
 
-# Step 2
+# Step 2 
+
+It's time to register your bot.  You can do this via https://discordapp.com/developers/applications/me
+
+Name it whatever you want the bot to be named. One the app is created click the Create Bot User button. This will give you the token for the config file. Step 5 - Invite your bot
+
+Now that the bot is running you need to invite it to your server. Go back to your discord application page and look for the client/app id. Next head too https://discordapp.com/oauth2/authorize?&client_id=**INSERT_ID_HERE**&scope=bot and authorize it for your desired server.  **Keep the token key available from the bot page, we will need this later.**
+
+# Step 3
 
 We will be installing the bot via Git.  If you don't have it installed install by:
 >sudo apt-get install git -y
@@ -23,7 +31,7 @@ Now time to clone the bot
 >git clone https://github.com/Jimmy062006/Opux.git
 
 ~~will update more, ran out of time.
-# Step 3
+# Step 4
 
 Install MySql
 >apt-get install mysql-server expect -y
@@ -50,4 +58,45 @@ You need to replace "yourpasswordhere" with your own. Successfully running this 
 
 >Query OK, 0 rows affected (0.00 sec)
 
+Now it is time to build some of the database.  I personally used phpmyadmin.  If you don't already have that.  Here is a great guide.  https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-16-04
+
+>CREATE TABLE `authUsers` (
+  `id` int(15) NOT NULL,
+  `eveName` varchar(365) COLLATE utf8_unicode_ci NOT NULL,
+  `characterID` varchar(64) COLLATE utf8_unicode_ci NOT NULL,
+  `discordID` varchar(64) COLLATE utf8_unicode_ci NOT NULL,
+  `role` varchar(64) COLLATE utf8_unicode_ci NOT NULL,
+  `active` varchar(10) COLLATE utf8_unicode_ci NOT NULL DEFAULT 'yes',
+  `addedOn` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+
+>CREATE TABLE `pendingUsers` (
+  `id` int(56) NOT NULL,
+  `characterID` varchar(128) NOT NULL,
+  `corporationID` varchar(128) NOT NULL,
+  `allianceID` varchar(128) NOT NULL,
+  `groups` varchar(128) NOT NULL,
+  `authString` varchar(128) NOT NULL,
+  `active` varchar(128) NOT NULL,
+  `dateCreated` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+
 **REMEMBER** the password for the discord database user as we will need it later to configure Opux.
+
+# STEP 5
+
+Time to get into the settings.json to set it up
+>cd Opux/src/Opux
+
+Once in the folder run:
+>dotnet restore
+
+This will build everything for us to edit.
+>nano settings.new.json
+
+Key things in the settings.new.json.
+>token (this is the token of your bot from the discord webpage
+
+>Guildid (this is your discord server)
+
+>connstring (this is your mysql info)
