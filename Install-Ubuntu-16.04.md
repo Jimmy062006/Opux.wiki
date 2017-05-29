@@ -138,4 +138,9 @@ dotnet run
 There you have it, you should now have a fully functional bot on your discord.
 
 # NOTES
->To bring up your bot run screen and navigate to Opux/src/Opux and start it with dotnet run. Now detach the screen (Ctrl + A , D) and see your bot coming alive.
+>To bring up your bot run screen and navigate to Opux/src/Opux and start it with:
+''
+dotnet run
+''
+ Now detach the screen (Ctrl + A , D) and see your bot coming alive.
+
