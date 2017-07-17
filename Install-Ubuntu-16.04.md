@@ -33,12 +33,12 @@ Now time to clone the bot
 ```
 git clone https://github.com/Jimmy062006/Opux.git
 ```
-~~will update more, ran out of time.
+
 # Step 5
 
 Install MySql
 ```
-apt-get install mysql-server expect -y
+apt-get install mysql-server
 ```
 Fire up MySql
 ```
