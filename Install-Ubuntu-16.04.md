@@ -1,17 +1,13 @@
 # Step 1
 
-Head over to https://www.microsoft.com/net/core#linuxubuntu to ensure the code below is correct.  **It is probably best to use their code.**
+Update your machine.
 
-```
- sudo sh -c 'echo "deb [arch=amd64] https://apt-mo.trafficmanager.net/repos/dotnet-release/ xenial main" > /etc/apt/sources.list.d/dotnetdev.list' 
-```
-```
-sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 417A0893> 
-```
 ```
 sudo apt-get update
 ```
-Now that we've added the repository we can now install.
+
+Install dotcore.
+
 ```
 sudo apt-get install dotnet-dev-1.0.4
 ```
@@ -46,7 +42,7 @@ apt-get install mysql-server expect -y
 ```
 Fire up MySql
 ```
-mysql -uroot -p
+mysql -u root -p
 ```
 This will prompt you for a password. Use the password you configured.  You should get something like below.
 ```
@@ -72,31 +68,15 @@ You need to replace "yourpasswordhere" with your own. Successfully running this 
 ```
 Query OK, 0 rows affected (0.00 sec)
 ```
-Now it is time to build some of the database.  I personally used phpmyadmin.  If you don't already have that.  Here is a great guide.  https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-16-04  You will kiss me later.
+Now it is time to import the database schema.
 
-```
-CREATE TABLE `authUsers` (
-  `id` int(15) NOT NULL,
-  `eveName` varchar(365) COLLATE utf8_unicode_ci NOT NULL,
-  `characterID` varchar(64) COLLATE utf8_unicode_ci NOT NULL,
-  `discordID` varchar(64) COLLATE utf8_unicode_ci NOT NULL,
-  `role` varchar(64) COLLATE utf8_unicode_ci NOT NULL,
-  `active` varchar(10) COLLATE utf8_unicode_ci NOT NULL DEFAULT 'yes',
-  `addedOn` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP
-) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
-```
-```
-CREATE TABLE `pendingUsers` (
-  `id` int(56) NOT NULL,
-  `characterID` varchar(128) NOT NULL,
-  `corporationID` varchar(128) NOT NULL,
-  `allianceID` varchar(128) NOT NULL,
-  `groups` varchar(128) NOT NULL,
-  `authString` varchar(128) NOT NULL,
-  `active` varchar(128) NOT NULL,
-  `dateCreated` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP
-) ENGINE=InnoDB DEFAULT CHARSET=latin1;
-```
+Type
+
+```mysql -u discord -p discord < schema.sql```
+
+Enter the password you used in the previous step. It should output something like below.
+
+```Query OK, 1 row affected (0.00 sec)```
 
 **REMEMBER** the password for the discord database user as we will need it later to configure Opux.
 
@@ -149,7 +129,7 @@ Now detach the screen (Ctrl + A , D) and see your bot coming alive.
 Number 2:
 
 ```
-screen -dmSL Opux bash -c 'while true ; do dotnet run ; done' && screen -r Opux
+screen -dmS Opux bash -c 'while true ; do dotnet run ; done'
 ```
 
 This will create a log file as well that you can read and means you can resume the screen using screen -r Opux
