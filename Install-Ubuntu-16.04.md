@@ -1,19 +1,19 @@
 # Step 1
 
-Update your machine.
+*Update your machine.*
 
 ```
 sudo apt-get update
 ```
 
-Install dotcore.
+*Install dotcore.*
 
 ```
 sudo apt-get install dotnet-dev-1.0.4
 ```
 This will take some time.  Go grab a beer.
 
-For Ubuntu 14.04 do the below
+*For Ubuntu 14.04 do the below*
 ```
 sudo sh -c 'echo "deb [arch=amd64] https://apt-mo.trafficmanager.net/repos/dotnet-release/ trusty main" > /etc/apt/sources.list.d/dotnetdev.list'
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 417A0893
