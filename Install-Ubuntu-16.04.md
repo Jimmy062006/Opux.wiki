@@ -11,7 +11,7 @@ sudo apt-get update
 ```
 sudo apt-get install dotnet-dev-1.0.4
 ```
-**This will take some time.  Go grab a beer.**
+*This will take some time.  Go grab a beer.*
 
 **For Ubuntu 14.04 do the below**
 ```
