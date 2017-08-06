@@ -1,32 +1,32 @@
 # Step 1
 
-*Update your machine.*
+**Update your machine.**
 
 ```
 sudo apt-get update
 ```
 
-*Install dotcore.*
+**Install dotcore.**
 
 ```
 sudo apt-get install dotnet-dev-1.0.4
 ```
-This will take some time.  Go grab a beer.
+**This will take some time.  Go grab a beer.**
 
-*For Ubuntu 14.04 do the below*
+**For Ubuntu 14.04 do the below**
 ```
 sudo sh -c 'echo "deb [arch=amd64] https://apt-mo.trafficmanager.net/repos/dotnet-release/ trusty main" > /etc/apt/sources.list.d/dotnetdev.list'
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 417A0893
 sudo apt-get update
 sudo apt-get install dotnet-dev-1.0.4
 ```
-# Step 2 
+# Step 2
 
 It's time to register your bot.  You can do this via https://discordapp.com/developers/applications/me
 
 Name it whatever you want the bot to be named. Once the app is created click the Create Bot User button. This will give you the token for the config file.
 
-# Step 3 
+# Step 3
 
 Now that the bot is made you need to invite it to your server. Go back to your discord application page and look for the client/app id. Next head too https://discordapp.com/oauth2/authorize?&client_id=**INSERT_ID_HERE**&scope=bot and authorize it for your desired server.  **Keep the token key available from the bot page, we will need this later.**
 
