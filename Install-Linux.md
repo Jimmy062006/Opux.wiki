@@ -100,6 +100,7 @@ Key things in the settings.new.json.
 token (this is the token of your bot from the discord webpage
 Guildid (this is your discord server)
 connstring (this is your mysql info)
+logchan (this channel is required and may contain sensitive information)
 ```
 If you decide to use the fleetup.  The UserId and APICode there is not EVE, it is from the Fleetup website.
 
