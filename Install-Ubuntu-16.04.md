@@ -10,6 +10,7 @@ sudo apt-get update
 
 ```
 Follow the instructions here for you OS
+
 https://www.microsoft.com/net/core
 ```
 *This will take some time.  Go grab a beer.*
