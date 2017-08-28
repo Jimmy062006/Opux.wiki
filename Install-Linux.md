@@ -8,11 +8,10 @@ sudo apt-get update
 
 **Install dotcore.**
 
-```
 Follow the instructions here for you OS
 
 https://www.microsoft.com/net/core
-```
+
 *This will take some time.  Go grab a beer.*
 
 # Step 2
