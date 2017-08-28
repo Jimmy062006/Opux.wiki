@@ -9,17 +9,11 @@ sudo apt-get update
 **Install dotcore.**
 
 ```
-sudo apt-get install dotnet-dev-1.0.4
+Follow the instructions here for you OS
+https://www.microsoft.com/net/core
 ```
 *This will take some time.  Go grab a beer.*
 
-**For Ubuntu 14.04 do the below**
-```
-sudo sh -c 'echo "deb [arch=amd64] https://apt-mo.trafficmanager.net/repos/dotnet-release/ trusty main" > /etc/apt/sources.list.d/dotnetdev.list'
-sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 417A0893
-sudo apt-get update
-sudo apt-get install dotnet-dev-1.0.4
-```
 # Step 2
 
 It's time to register your bot.  You can do this via https://discordapp.com/developers/applications/me
@@ -115,7 +109,7 @@ dotnet build
 ```
 
 Rename your settings.new.json to settings.json and copy it to:
-```Opux/src/Opux/bin/Debug/netcoreapp1.1/```
+```Opux/src/Opux/bin/Debug/netcoreapp2.0/```
 
 It's time to really make the magic come and bring your bot alive!
 ```
