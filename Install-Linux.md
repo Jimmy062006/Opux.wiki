@@ -93,6 +93,8 @@ dotnet restore
 dotnet build
 ```
 This will build everything.
+
+Now we will copy and edit the settings file
 ```
 cd bin/Debug/netcoreapp2.0
 cp settings.new.json settings.json
