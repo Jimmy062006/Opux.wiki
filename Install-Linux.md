@@ -83,17 +83,20 @@ Enter the password you used in the previous step. It should output something lik
 
 # STEP 6
 
-Time to get into the settings.json to set it up
+Time to set up settings.json
 ```
 cd Opux/src/Opux
 ```
 Once in the folder run:
 ```
 dotnet restore
+dotnet build
 ```
-This will build everything for us to edit.
+This will build everything.
 ```
-nano settings.new.json
+cd bin/Debug/netcoreapp2.0
+cp settings.new.json settings.json
+nano settings.json
 ```
 Key things in the settings.new.json.
 ```
