@@ -30,8 +30,18 @@ This is an attempt at explaining what all the settings do in the settings file.
 |authInterval    |int|Amount of time in min's between auth interval|"authInterval": 30|
 |adminRoles    |string array|Discord roles to allow use of Admin commands|"adminRoles": [ "Admin", "Role2" ]|
 
+## mysqlConfig
+
+| Name        |Type | Definition           |  Example   |
+| --------------- |:-------------|:----------------------|:---------------|
+| hostname |string|Mysql server hostname|    "hostname": "localhost"|
+ | port |string|Mysql server port|   "port": "3306"|
+ | username |string|Mysql username|   "username": "discord"|
+ | password |string|Mysql password|   "password": "password"|
+ | database |string|Mysql database name|   "database": "discord"|
+
 ## killFeed Section
-## 
+
 | Name        |Type| Definition           |  Example   |
 | -------------- |:---|:------------------------|:---------------|
 | bigKill| int |ISK value for a global big kill |  "bigKill": 1000000000 |"|
