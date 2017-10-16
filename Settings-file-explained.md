@@ -9,7 +9,7 @@ This is an attempt at explaining what all the settings do in the settings file.
 | --------------- |:-------------|:----------------------|:---------------|
 | name      |   string | Name for your bot in discord |  "name": "Opux" |
 | game|string|Playing line on Discord|"game": "Status"|
-|token|string|Discord Bot Token|"token": "mwZKZN42NYiDl8SMx7QbmwZKZN42NYiDl8SMx7Qb"|
+|token|string|Discord Bot Token|"token": "mydiscordtoken"|
 |Windows7Compatable |bool|Windows 7 Compatability mode|"Windows7Compatable": false|
 |commandprefix|string|Bot's command prefix use only 1 character|"commandprefix": "!"|
 |logchan      |int|Channel log messages are sent to|"logchan": 0|
