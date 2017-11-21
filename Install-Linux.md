@@ -100,7 +100,7 @@ cd bin/Debug/netcoreapp2.0
 cp settings.new.json settings.json
 nano settings.json
 ```
-Key things in the settings.new.json.
+Key things in the settings.json.
 ```
 token (this is the token of your bot from the discord webpage
 Guildid (this is your discord server)
