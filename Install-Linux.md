@@ -114,8 +114,8 @@ Now lets get this party started!  While we are still in the Opux directory lets 
 dotnet build
 ```
 
-Rename your settings.new.json to settings.json and copy it to:
-```Opux/src/Opux/bin/Debug/netcoreapp2.0/```
+We will now copy the settings file to the working directory for Opux:
+```cp settings.json Opux/src/Opux/bin/Debug/netcoreapp2.0/```
 
 It's time to really make the magic come and bring your bot alive!
 ```
