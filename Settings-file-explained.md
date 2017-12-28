@@ -45,3 +45,48 @@ This is an attempt at explaining what all the settings do in the settings file.
 | Name        |Type| Definition           |  Example   |
 | -------------- |:---|:------------------------|:---------------|
 | bigKill| int |ISK value for a global big kill |  "bigKill": 1000000000 |"|
+| bigkillchannel | int | ChannelID in Discord | "bigkillchannel": 289530360696668163|"|
+| losses | bool | Post loss mails | "losses": true |"|
+| reDisqID | string | Used for multiple bots | "reDisqID": "PUB" |"|
+| radius | int | Jumps to remote kills 0 = disabled | "radius": 5 |"|
+| radiusChannel | int | ChannelID in Discord| "radiusChannel": 293129013357051904 |"|
+| radiusSystem | string | System name for radius | "radiusSystem": "Jita" |"|
+
+
+**Leave groupsConfig options as 0 to disable them.**
+
+| groupsConfig | Type | Definition| Example|
+| -------------- |:---|:------------------------|:---------------|
+| name | string | Descriptive name | "name": "ALLIANCE" |"|
+| channel| int | sdf | "channel": 393156031972245505 |"|
+| corpID| int| CorpID from zKill | "corpID": 109299958 |"|
+| allianceID | int | AllianceID from zKill | "allianceID": 117115316 |"|
+| minimumValue | int | Minimum ISK Value to Post Kill | "minimumValue": 0 |"|
+| minimumLossValue | int | Minimum ISK Value to Post Loss | "minimumLossValue": 0 |"|
+| bigKill | int | Value to Post as Big Kill | "bigKill": 0|"|
+| bigKillChannel | int | ChanneID to Post bigKill to | "bigKillChannel": 393156031972245505 |"|
+
+Seperate groups like these example and only set either the corp or alliance for a single group.
+
+        "groupsConfig": {
+      "group1": {
+        "name": "ANYTHING",
+        "channel": 289530360696668163,
+        "corpID": 0,
+        "allianceID": 117115316,
+        "minimumValue": 0,
+        "minimumLossValue": 0,
+        "bigKill": 0,
+        "bigKillChannel": 289530360696668163
+      },
+      "group2": {
+        "name": "ANYTHING",
+        "channel": 289530360696668163,
+        "corpID": 0,
+        "allianceID": 117115316,
+        "minimumValue": 0,
+        "minimumLossValue": 0,
+        "bigKill": 0,
+        "bigKillChannel": 289530360696668163
+      }
+    }
