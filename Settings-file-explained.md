@@ -68,7 +68,7 @@ This is an attempt at explaining what all the settings do in the settings file.
 
 Seperate groups like these example and only set either the corp or alliance for a single group.
 
-        "groupsConfig": {
+    "groupsConfig": {
       "group1": {
         "name": "ANYTHING",
         "channel": 289530360696668163,
