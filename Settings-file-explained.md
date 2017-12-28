@@ -66,7 +66,7 @@ This is an attempt at explaining what all the settings do in the settings file.
 | bigKill | int | Value to Post as Big Kill | "bigKill": 0|"|
 | bigKillChannel | int | ChanneID to Post bigKill to | "bigKillChannel": 393156031972245505 |"|
 
-Seperate groups like these example and only set either the corp or alliance for a single group.
+Seperate groups like this example and only set either the corp or alliance for a single group.
 
     "groupsConfig": {
       "group1": {
